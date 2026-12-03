@@ -16,19 +16,26 @@
   month: 12
   day: 14
   time: 9-10 AM ET
-  presenter: Ryley
+  presenter: Secret Santa!
   location: 36-462 (Allen Room)
 
 - year: 2027
   month: 1
   day: 11
   time: 9-10 AM ET
-  presenter: Kyucheol
+  presenter: Ryley
   location: 36-462 (Allen Room)
 
 - year: 2027
   month: 1
   day: 25
+  time: 9-10 AM ET
+  presenter: Kyucheol
+  location: 36-462 (Allen Room)
+
+  - year: 2027
+  month: 2
+  day: 1
   time: 9-10 AM ET
   presenter: Giulianna
   location: 36-462 (Allen Room)
